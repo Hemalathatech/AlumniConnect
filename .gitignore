@@ -1,0 +1,27 @@
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+coverage/
+
+# Python / AI Service
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Editor / OS
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

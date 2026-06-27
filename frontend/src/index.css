@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  --color-primary: #061542;
+  --color-primary-container: #1e2b58;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #8793c7;
+  
+  --color-secondary: #595d72;
+  --color-secondary-container: #dee1fa;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #5f6378;
+
+  --color-tertiary: #2a1400;
+  --color-tertiary-container: #472600;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #be8b5b;
+  
+  --color-surface: #f8f9fa;
+  --color-surface-bright: #f8f9fa;
+  --color-surface-dim: #d9dadb;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f4f5;
+  --color-surface-container: #edeeef;
+  --color-surface-container-high: #e7e8e9;
+  --color-surface-container-highest: #e1e3e4;
+  
+  --color-on-surface: #191c1d;
+  --color-on-surface-variant: #45464f;
+  
+  --color-outline: #767680;
+  --color-outline-variant: #c6c5d0;
+  
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+  
+  --color-inverse-surface: #2e3132;
+  --color-inverse-on-surface: #f0f1f2;
+  --color-inverse-primary: #b8c4fb;
+}
+
+@layer base {
+  html, body {
+    @apply font-body bg-surface text-on-surface;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-on-surface;
+  }
+}
