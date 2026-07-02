@@ -169,7 +169,8 @@ router.get(
       };
 
       // 4. Call Python AI Service
-      const aiResponse = await axios.post('http://localhost:5001/recommend/mentors', payload);
+      const aiServiceUrl = process.env.AI_SERVICE_URL || 'http://localhost:5001';
+      const aiResponse = await axios.post(`${aiServiceUrl}/recommend/mentors`, payload);
 
       if (aiResponse.data.success) {
         res.json(aiResponse.data.data);
@@ -228,7 +229,8 @@ router.get(
       };
 
       // Call Python AI Service
-      const aiResponse = await axios.post('http://localhost:5001/recommend/jobs', payload);
+      const aiServiceUrl = process.env.AI_SERVICE_URL || 'http://localhost:5001';
+      const aiResponse = await axios.post(`${aiServiceUrl}/recommend/jobs`, payload);
 
       if (aiResponse.data.success) {
         res.json({ success: true, data: aiResponse.data.data });
